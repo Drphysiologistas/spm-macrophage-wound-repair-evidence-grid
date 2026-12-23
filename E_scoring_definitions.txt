@@ -1,0 +1,66 @@
+INDEPENDENT RE-SCORING OF THE EVIDENCE GRID
+Instructions for the second rater
+
+WHAT THIS IS FOR
+The review's central claim rests on how 23 studies were scored against five steps of a
+causal chain. One rater (AS) charted that grid. A reviewer can fairly ask whether a
+second person, reading the same papers, would score them the same way. You are that
+second person. Your scores will be compared with the charted ones, agreement will be
+reported as Cohen's kappa, and every disagreement will be resolved by discussion
+between us and recorded. Disagreement is not failure. A grid with no disagreement at
+all usually means the second rater was not truly blind.
+
+THE BLINDING RULE - PLEASE READ BEFORE YOU OPEN ANYTHING ELSE
+Do not look at the manuscript, at Table 1, or at Figure 1 before you finish scoring.
+Those contain the charted answers, and seeing them makes the whole exercise worthless.
+You are scoring from the 23 papers themselves. If you have already seen the table,
+please say so - we will report that honestly rather than hide it.
+
+WHAT YOU NEED
+The 23 papers listed in Aljehani_Scoring_Sheet.csv, by first author, year and reference
+number. AS will send them. You do not need anything else from the manuscript.
+
+WHAT TO DO
+Open Aljehani_Scoring_Sheet.csv. It has 115 rows: 23 studies x 5 steps. For each row,
+write one of three words in the Score column:
+
+  filled   The step was measured directly, with the method named in the paper.
+  open     The step was addressed only indirectly, or by a proxy the definitions below
+           exclude from "filled".
+  dash     The step was not assessed in that study. This records absence of
+           measurement, not a negative result.
+
+Use the Note column whenever the call was not obvious. Those notes are what we will
+discuss, and several of them will end up in the supplementary material.
+
+THE DEFINITIONS - these decide the hard cases, please apply them strictly
+
+  Step 1, SPM exposure. "filled" means a specialized pro-resolving mediator was
+  administered, or its endogenous level was directly manipulated and measured.
+
+  Step 2, Receptor engagement. "filled" requires genetic deletion or selective
+  pharmacological blockade of an SPM receptor, with loss of effect shown.
+  Perturbing mediator biosynthesis instead of the receptor is "open", not "filled".
+  A systemically given antagonist, not restricted to the macrophage, is also "open".
+
+  Step 3, Macrophage metabolic flux. "filled" requires extracellular flux analysis
+  (Seahorse: OCR, ECAR), substrate tracing (for example 13C), or genetic perturbation
+  of a defined metabolic node. Transcriptional signatures of metabolic reprogramming
+  do NOT qualify, and neither do polarisation markers such as CD206, Arg1 or iNOS.
+  This column carries the review's central claim, so please be strictest here.
+
+  Step 4, Efferocytosis. "filled" requires quantified uptake or clearance of apoptotic
+  or necroptotic cells. Macrophage counts alone do NOT qualify.
+
+  Step 5, Wound outcome. "filled" requires a repair endpoint measured in the wound
+  itself. A repair endpoint in another organ is "open". Pain, rather than repair, is
+  "open".
+
+TIER
+The Tier column is already filled in and you do not need to score it. It describes the
+model, not the quality of the work: 2 = animal surgical repair, 3 = animal non-surgical
+wound, 4 = other injured tissue in vivo, 5 = isolated or circulating cells.
+
+WHEN YOU ARE DONE
+Save the file and send it back. Nothing else is needed from you until we meet to
+resolve the disagreements.

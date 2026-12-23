@@ -1,0 +1,116 @@
+Study,Ref,Tier,Step,Charted_score,Charted_qualifier
+Willenborg 2021,4,3,1 SPM exposure,dash,
+Willenborg 2021,4,3,2 Receptor engagement,dash,
+Willenborg 2021,4,3,3 Macrophage metabolic flux,filled,in wound macrophages
+Willenborg 2021,4,3,4 Efferocytosis,dash,
+Willenborg 2021,4,3,5 Wound outcome,filled,
+Zhang 2019,6,4,1 SPM exposure,dash,
+Zhang 2019,6,4,2 Receptor engagement,dash,
+Zhang 2019,6,4,3 Macrophage metabolic flux,filled,
+Zhang 2019,6,4,4 Efferocytosis,filled,
+Zhang 2019,6,4,5 Wound outcome,open,myocardium
+Bosurgi 2017,14,4,1 SPM exposure,dash,
+Bosurgi 2017,14,4,2 Receptor engagement,dash,
+Bosurgi 2017,14,4,3 Macrophage metabolic flux,open,"repair programme, no flux"
+Bosurgi 2017,14,4,4 Efferocytosis,open,sensor ablation
+Bosurgi 2017,14,4,5 Wound outcome,open,"lung, gut"
+Huang 2014,15,5,1 SPM exposure,dash,
+Huang 2014,15,5,2 Receptor engagement,dash,
+Huang 2014,15,5,3 Macrophage metabolic flux,filled,
+Huang 2014,15,5,4 Efferocytosis,dash,
+Huang 2014,15,5,5 Wound outcome,dash,
+Hosseini 2021,7,4,1 SPM exposure,filled,
+Hosseini 2021,7,4,2 Receptor engagement,dash,
+Hosseini 2021,7,4,3 Macrophage metabolic flux,filled,
+Hosseini 2021,7,4,4 Efferocytosis,filled,
+Hosseini 2021,7,4,5 Wound outcome,dash,
+Gerlach 2020,17,4,1 SPM exposure,filled,
+Gerlach 2020,17,4,2 Receptor engagement,dash,
+Gerlach 2020,17,4,3 Macrophage metabolic flux,dash,
+Gerlach 2020,17,4,4 Efferocytosis,filled,
+Gerlach 2020,17,4,5 Wound outcome,dash,
+Pena Calderin 2022,16,5,1 SPM exposure,filled,
+Pena Calderin 2022,16,5,2 Receptor engagement,dash,
+Pena Calderin 2022,16,5,3 Macrophage metabolic flux,filled,
+Pena Calderin 2022,16,5,4 Efferocytosis,dash,
+Pena Calderin 2022,16,5,5 Wound outcome,dash,
+Mounier 2013,18,4,1 SPM exposure,dash,
+Mounier 2013,18,4,2 Receptor engagement,dash,
+Mounier 2013,18,4,3 Macrophage metabolic flux,open,AMPK node
+Mounier 2013,18,4,4 Efferocytosis,filled,
+Mounier 2013,18,4,5 Wound outcome,open,muscle
+Saito 2015,8,2,1 SPM exposure,filled,
+Saito 2015,8,2,2 Receptor engagement,open,biosynthesis only
+Saito 2015,8,2,3 Macrophage metabolic flux,dash,
+Saito 2015,8,2,4 Efferocytosis,filled,
+Saito 2015,8,2,5 Wound outcome,filled,histological
+Li 2026,20,2,1 SPM exposure,filled,
+Li 2026,20,2,2 Receptor engagement,filled,Gpr37-null
+Li 2026,20,2,3 Macrophage metabolic flux,dash,
+Li 2026,20,2,4 Efferocytosis,filled,
+Li 2026,20,2,5 Wound outcome,open,"pain, not repair"
+Wang 2020,39,2,1 SPM exposure,filled,
+Wang 2020,39,2,2 Receptor engagement,dash,
+Wang 2020,39,2,3 Macrophage metabolic flux,dash,
+Wang 2020,39,2,4 Efferocytosis,dash,
+Wang 2020,39,2,5 Wound outcome,filled,"socket closure, bone fill"
+Papathanasiou 2022,30,2,1 SPM exposure,filled,
+Papathanasiou 2022,30,2,2 Receptor engagement,dash,
+Papathanasiou 2022,30,2,3 Macrophage metabolic flux,dash,
+Papathanasiou 2022,30,2,4 Efferocytosis,dash,
+Papathanasiou 2022,30,2,5 Wound outcome,filled,
+Sansbury 2020,40,3,1 SPM exposure,filled,
+Sansbury 2020,40,3,2 Receptor engagement,filled,myeloid-specific
+Sansbury 2020,40,3,3 Macrophage metabolic flux,open,transcriptional only
+Sansbury 2020,40,3,4 Efferocytosis,dash,
+Sansbury 2020,40,3,5 Wound outcome,filled,cutaneous + muscle
+Reis 2017,41,3,1 SPM exposure,filled,
+Reis 2017,41,3,2 Receptor engagement,open,ALX antagonist
+Reis 2017,41,3,3 Macrophage metabolic flux,dash,
+Reis 2017,41,3,4 Efferocytosis,open,counts only
+Reis 2017,41,3,5 Wound outcome,filled,
+Dardenne 2022,42,3,1 SPM exposure,open,endogenous LXA4
+Dardenne 2022,42,3,2 Receptor engagement,open,LOX knockouts
+Dardenne 2022,42,3,3 Macrophage metabolic flux,dash,
+Dardenne 2022,42,3,4 Efferocytosis,filled,wound macrophages
+Dardenne 2022,42,3,5 Wound outcome,filled,
+Hong 2014,43,3,1 SPM exposure,filled,
+Hong 2014,43,3,2 Receptor engagement,dash,
+Hong 2014,43,3,3 Macrophage metabolic flux,dash,
+Hong 2014,43,3,4 Efferocytosis,dash,
+Hong 2014,43,3,5 Wound outcome,filled,
+Tang 2013,26,3,1 SPM exposure,filled,
+Tang 2013,26,3,2 Receptor engagement,dash,
+Tang 2013,26,3,3 Macrophage metabolic flux,dash,
+Tang 2013,26,3,4 Efferocytosis,filled,
+Tang 2013,26,3,5 Wound outcome,filled,
+Hellmann 2018,27,3,1 SPM exposure,filled,
+Hellmann 2018,27,3,2 Receptor engagement,filled,keratinocyte
+Hellmann 2018,27,3,3 Macrophage metabolic flux,dash,
+Hellmann 2018,27,3,4 Efferocytosis,dash,
+Hellmann 2018,27,3,5 Wound outcome,filled,
+Menon 2017,28,3,1 SPM exposure,filled,
+Menon 2017,28,3,2 Receptor engagement,dash,
+Menon 2017,28,3,3 Macrophage metabolic flux,dash,
+Menon 2017,28,3,4 Efferocytosis,dash,
+Menon 2017,28,3,5 Wound outcome,filled,
+Bohr 2013,29,3,1 SPM exposure,filled,
+Bohr 2013,29,3,2 Receptor engagement,dash,
+Bohr 2013,29,3,3 Macrophage metabolic flux,dash,
+Bohr 2013,29,3,4 Efferocytosis,dash,
+Bohr 2013,29,3,5 Wound outcome,filled,
+Birkl 2019,44,4,1 SPM exposure,dash,
+Birkl 2019,44,4,2 Receptor engagement,filled,global + chimera
+Birkl 2019,44,4,3 Macrophage metabolic flux,dash,
+Birkl 2019,44,4,4 Efferocytosis,dash,
+Birkl 2019,44,4,5 Wound outcome,open,colonic mucosa
+Uno 2016,9,5,1 SPM exposure,open,multicomponent
+Uno 2016,9,5,2 Receptor engagement,dash,
+Uno 2016,9,5,3 Macrophage metabolic flux,dash,
+Uno 2016,9,5,4 Efferocytosis,dash,
+Uno 2016,9,5,5 Wound outcome,open,"clinical, no wound tissue"
+Albers-Warle 2025,31,5,1 SPM exposure,dash,
+Albers-Warle 2025,31,5,2 Receptor engagement,dash,
+Albers-Warle 2025,31,5,3 Macrophage metabolic flux,dash,
+Albers-Warle 2025,31,5,4 Efferocytosis,dash,
+Albers-Warle 2025,31,5,5 Wound outcome,open,clinical context

@@ -1,0 +1,30 @@
+
+ALL 115 CELLS
+  n cells              115
+  observed agreement   0.870  (100/115)
+  Cohen's kappa        0.787   95% CI 0.686 to 0.887
+  PABAK                0.804
+
+METABOLIC FLUX COLUMN ONLY (carries the central claim)
+  n cells              23
+  observed agreement   0.783  (18/23)
+  Cohen's kappa        0.606   95% CI 0.301 to 0.912
+  PABAK                0.674
+    note: n=23 is small; report this CI as wide, do not read precision into it.
+
+15 disagreements written to merged_for_resolution.csv for discussion.
+  Albers-Warle 2025      5 Wound outcome              charted=open    Aljehani=dash
+  Bosurgi 2017           4 Efferocytosis              charted=open    Aljehani=filled
+  Dardenne 2022          1 SPM exposure               charted=open    Aljehani=filled
+  Dardenne 2022          3 Macrophage metabolic flux  charted=dash    Aljehani=open
+  Gerlach 2020           5 Wound outcome              charted=dash    Aljehani=open
+  Hosseini 2021          5 Wound outcome              charted=dash    Aljehani=open
+  Mounier 2013           3 Macrophage metabolic flux  charted=open    Aljehani=filled
+  Pena Calderin 2022     2 Receptor engagement        charted=dash    Aljehani=filled
+  Reis 2017              2 Receptor engagement        charted=open    Aljehani=filled
+  Reis 2017              4 Efferocytosis              charted=open    Aljehani=dash
+  Saito 2015             3 Macrophage metabolic flux  charted=dash    Aljehani=open
+  Saito 2015             5 Wound outcome              charted=filled  Aljehani=open
+  Sansbury 2020          3 Macrophage metabolic flux  charted=open    Aljehani=dash
+  Tang 2013              2 Receptor engagement        charted=dash    Aljehani=filled
+  Wang 2020              3 Macrophage metabolic flux  charted=dash    Aljehani=open
