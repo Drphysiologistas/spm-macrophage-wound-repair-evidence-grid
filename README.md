@@ -9,7 +9,7 @@ Department of Anatomy and Physiology / Department of Pathology, College of Medic
 Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh, Saudi Arabia
 
 These files let a reader recompute every agreement figure reported in the article and
-inspect every scoring decision behind Table 1 and Figure 1.
+inspect every scoring decision behind Table 2 and Figure 3.
 
 ## What the data are
 
@@ -25,7 +25,7 @@ wound-level outcome), giving a grid of 115 cells. Each cell is one of:
 
 The grid was charted twice, independently. Agreement between the two chartings is
 reported in the article; all fifteen disagreements were then resolved against the
-primary papers, and the resolved scores are what Table 1 and Figure 1 show.
+primary papers, and the resolved scores are what Table 2 and Figure 3 show.
 
 ## Files
 
@@ -56,7 +56,9 @@ PABAK 0.804), and 78.3% over the 23 cells of the metabolic flux column
 
 The `Ref` column gives each study's reference number **in the published article**.
 Earlier drafts used a different numbering; the numbers here have been brought into
-line with the final reference list.
+line with the final reference list. Version 2 of this deposit corrects five of them
+(Dardenne 40, Sansbury 41, Birkl 42, Reis 43, Hong 49) and fills the `Resolved_score`
+column of `G_cell_by_cell_comparison.csv`, which was left empty in version 1.
 
 ## How the chartings were produced
 
